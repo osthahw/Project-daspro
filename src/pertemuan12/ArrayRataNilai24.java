@@ -1,12 +1,15 @@
 //Percobaan 3 (uji wajib tambahan)
 //salah satu nilai yang diinput 
 //30 + (24 mod 71) = 54
-package pertemuan11;
+package pertemuan12;
 import java.util.Scanner;
 public class ArrayRataNilai24 {
         public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        int[] nilaiMhs = new int[10];
+        System.out.print("Masukkan jumlah mahasiswa: ");
+        int jmlMhs = input.nextInt();
+        
+        int[] nilaiMhs = new int[jmlMhs];
         int total = 0;
         double rata2;
 

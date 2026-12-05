@@ -17,7 +17,6 @@ public class Numbers24{
             System.out.println("Panjang baris ke-" + (i + 1) + ": " + myNumbers[i].length);
         }
 
-        // Tambahan Pertanyaan 7
         myNumbers[0] = new int[7];
         System.out.println(myNumbers.length);
         System.out.println(myNumbers[0].length);

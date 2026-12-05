@@ -34,7 +34,7 @@ public class PenjualanTiketBioskop24 {
                 diskon = 0.15; 
             } else if (jumlahTiket > 3) {
                 diskon = 0.12; 
-
+            }
             double hargaKotor = jumlahTiket * hargaTiket;
             double totalBayarPelanggan = hargaKotor - (hargaKotor * diskon);
 
@@ -48,6 +48,6 @@ public class PenjualanTiketBioskop24 {
         System.out.println("=== REKAP PENJUALAN HARI INI ===");
         System.out.println("Total tiket terjual: " + totalTikTerj);
         System.out.println("Total penjualan: Rp " + totalPenjUang);
-        }
+        
     }   
 }

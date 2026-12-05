@@ -4,7 +4,7 @@
 //Tugas 2 (uji wajib) 
 //indeks menu yang wajib dipesan
 //24 mod 7 = 3
-package pertemuan11;
+package pertemuan12;
 import java.util.Scanner;
 public class Tugas224 {
     public static void main(String[] args) {

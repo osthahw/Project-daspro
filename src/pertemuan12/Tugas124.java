@@ -4,7 +4,7 @@
 //Tugas 1 (uji wajib) 
 //salah satu nilai yang diinput 
 //24 mod 100 = 24
-package pertemuan11;
+package pertemuan12;
 import java.util.Scanner;
 public class Tugas124 {
     public static void main(String[] args) {

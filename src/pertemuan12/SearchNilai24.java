@@ -1,7 +1,7 @@
 //Percobaan 4 Bagian A (uji wajib tambahan)
 //key 
 //50 + (24 mod 50) = 74
-package pertemuan11;
+package pertemuan12;
 public class SearchNilai24 {
     public static void main(String[] args) {
         int[] nilai = {78, 65, 90, 55, 88, 72};
