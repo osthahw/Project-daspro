@@ -1,7 +1,5 @@
 package Jobsheet12;
-
 import java.util.Scanner;
-
 public class HitungBalok24 {
 
     static int hitungLuas(int pjg, int lb) {
@@ -14,24 +12,32 @@ public class HitungBalok24 {
         return volume;
     }
 
+    static int hitungLuasPermukaanBalok(int p, int l, int t) { 
+        int luasPermukaan = 2 * (hitungLuas(p, l) + hitungLuas(p, t) + hitungLuas(l, t));
+        return luasPermukaan;
+    }
+
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-        int p, l, t, L, vol;
+        int p, l, t, vol, luasPermukaan; 
 
-        System.out.println("Masukkan panjang");
-        p = input.nextInt();
+        for (int i = 1; i <= 3; i++) { 
+            System.out.println("=== Balok ke-" + i + " ==="); 
+            System.out.println("Masukkan panjang");
+            p = input.nextInt();
 
-        System.out.println("Masukkan lebar");
-        l = input.nextInt();
+            System.out.println("Masukkan lebar");
+            l = input.nextInt();
 
-        System.out.println("Masukkan tinggi");
-        t = input.nextInt();
+            System.out.println("Masukkan tinggi");
+            t = input.nextInt();
 
-        L = hitungLuas(p, l);
-        System.out.println("Luas Persegi Panjang adalah " + L);
+            vol = hitungVolume(t, p, l);
+            luasPermukaan = hitungLuasPermukaanBalok(p, l, t); 
 
-        vol = hitungVolume(t, p, l);
-        System.out.println("Volume Balok adalah " + vol);
+            System.out.println("Volume Balok ke-" + i + " adalah " + vol); 
+            System.out.println("Luas Permukaan Balok ke-" + i + " adalah " + luasPermukaan + "\n"); 
+        } 
 
         input.close();
     }
