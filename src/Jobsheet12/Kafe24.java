@@ -33,11 +33,33 @@ public class Kafe24 {
         Scanner sc = new Scanner(System.in);
         Menu("Andi", true);
 
-        System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
-        int pilihanMenu = sc.nextInt();
-        System.out.print("Masukkan jumlah item yang ingin dipesan: ");
-        int banyakItem = sc.nextInt();
-        int totalBayar = hitungTotalHarga24(pilihanMenu, banyakItem);
-        System.out.println("Total harga untuk pesanan Anda: Rp" + totalBayar);
+        int totalBayar = 0;
+        String lanjut;
+
+        while (true) {
+            System.out.print("\nMasukkan nomor menu yang ingin Anda pesan: ");
+            int pilihanMenu = sc.nextInt();
+
+            if (pilihanMenu < 1 || pilihanMenu > 6) {
+                System.out.println("Menu tidak tersedia");
+                continue;
+            }
+
+            System.out.print("Masukkan jumlah item yang ingin dipesan: ");
+            int banyakItem = sc.nextInt();
+            sc.nextLine(); 
+
+            totalBayar += hitungTotalHarga24(pilihanMenu, banyakItem);
+
+            System.out.print("Apakah ingin memesan menu lain? (y/n): ");
+            lanjut = sc.nextLine();
+            if (!lanjut.equalsIgnoreCase("y")) {
+                break;
+            }
+        }
+
+        System.out.println("\nTotal keseluruhan harga untuk pesanan Anda: Rp" + totalBayar);
+
+        sc.close();
     }
 }
